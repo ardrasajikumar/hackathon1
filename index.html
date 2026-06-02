@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Visual Mind Map</title>
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+
+</head>
+
+<body>
+
+  <h1>🧠 Visual Mind Map</h1>
+
+  <textarea
+    id="inputText"
+    placeholder="Enter ideas separated by commas..."
+  ></textarea>
+
+  <div class="button-group">
+
+    <button onclick="convertToVisual()">
+      Generate Mind Map
+    </button>
+
+    <button onclick="startStudyMode()">
+      🧠 Study Mode
+    </button>
+
+    <button onclick="revealNextNode()">
+      👁 Reveal Next
+    </button>
+
+    <button onclick="revealAllNodes()">
+      💡 Reveal All
+    </button>
+
+  </div>
+
+  <div id="viewport">
+
+    <svg id="connectionLayer"></svg>
+
+    <div id="mapContainer"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
